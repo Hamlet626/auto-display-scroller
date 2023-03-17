@@ -15,4 +15,6 @@ AutoDisplayListView: for displaying images carousel
 ImagesPopup: for a full screen List<url> page
 
 ## Features
-
+AutoDisplayListView
+ImagesPopup
+ResizedImage

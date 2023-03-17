@@ -1,3 +1,4 @@
+import 'package:auto_display_scroller/others/resized_image.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
@@ -16,9 +17,10 @@ class AutoDisplayListView extends HookConsumerWidget {
   final AutoDisplayScroller? controller;
   final double seperateSpace;
   final Color seperateColor;
+  final int? quality;
   const AutoDisplayListView(this.urls, {
     this.controller, this.height=240, this.seperateSpace=0,
-    this.seperateColor=Colors.white,Key? key,
+    this.seperateColor=Colors.white, this.quality, Key? key,
   }) : super(key: key);
 
   @override
@@ -54,7 +56,7 @@ class AutoDisplayListView extends HookConsumerWidget {
         itemBuilder: (context,i){
           return Container(width:offsets.value[i%urls.length],padding: EdgeInsets.only(right: seperateSpace),
               color: seperateColor,
-              child:Image.network(urls[i%urls.length],fit: BoxFit.fitHeight,));});
+              child:ResizedImage(urls[i%urls.length], quality:quality, fit: BoxFit.fitHeight,));});
   }
 
   scroll(InfiniteScrollController sc,List<double> offsets,double totalL,{bool next=true}){
