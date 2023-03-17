@@ -19,7 +19,7 @@ class ResizedImage extends HookConsumerWidget {
         child: CircularProgressIndicator(strokeWidth: 2,
           valueColor: AlwaysStoppedAnimation<Color>(Colors.white60),
         )),
-      errorBuilder: (ctx,e,st)=>Image.network(url,fit: BoxFit.cover,),
+      errorBuilder: (ctx,e,st)=>Image.network(url,fit: fit,),
     );
   }
 }
