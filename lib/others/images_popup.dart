@@ -36,7 +36,7 @@ class ImagesPopup extends HookWidget {
     final double belowSize = scrSize==0?64:scrSize==1?96:120;
     final tt=Theme.of(context).textTheme;
     return Column(crossAxisAlignment:CrossAxisAlignment.stretch,children: [
-      if(title!=null)Text(title!,style: (scrSize==0?tt.subtitle1:tt.headline6)?.copyWith(color: Colors.white),),
+      if(title!=null)Text(title!,style: (scrSize==0?tt.titleMedium:tt.titleLarge)?.copyWith(color: Colors.white),),
       const SizedBox(height: 32,),
       Expanded(child: Center(
         child: ConstrainedBox(constraints:BoxConstraints(maxHeight: maxh),
