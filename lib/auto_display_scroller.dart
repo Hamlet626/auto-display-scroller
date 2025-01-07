@@ -1,4 +1,4 @@
-library auto_display_scroller;
+library;
 
 /// A Calculator.
 class Calculator {

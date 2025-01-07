@@ -46,10 +46,12 @@ class AutoDisplayListView extends HookConsumerWidget {
             if(isMounted()&&total.value==offsets.value.reduce((v, e) => v+e))
               refresher.value++;
           })));
+      return null;
     },urls);
     useEffect(() {
       controller?.next=()=>scroll(sc, offsets.value,total.value);
       controller?.pre=()=>scroll(sc, offsets.value,total.value,next: false);
+      return null;
     },[controller]);
     useStream(Stream.periodic(const Duration(seconds: 2),(i)=>scroll(sc,offsets.value,total.value)));
     return InfiniteListView.builder(key:Key(urls.join()),controller:sc,scrollDirection: Axis.horizontal,

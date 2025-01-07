@@ -1,12 +1,9 @@
 name: auto_display_scroller
 description: Image components and popups carousel.
-version: 0.0.6
-publish_to: 'none'
-homepage:
+version: 0.0.7
+homepage: https://pub.dev/packages/auto_display_scroller
 
 environment:
-#  sdk: '>=2.18.2 <4.0.0'
-#  flutter: ">=1.17.0"
   sdk: ">=3.5.4 <4.0.0"
   flutter: ">=3.24.5"
 
